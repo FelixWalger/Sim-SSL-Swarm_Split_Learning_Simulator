@@ -1,0 +1,65 @@
+{
+  "swarms": [
+    {
+      "swarm_id": 0,
+      "client_ids": [
+        1,
+        2,
+        3
+      ],
+      "server_ids": [],
+      "comm_link_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "swarm_id": 1,
+      "client_ids": [],
+      "server_ids": [
+        1,
+        2
+      ],
+      "comm_link_ids": [
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "swarm_id": 2,
+      "client_ids": [],
+      "server_ids": [
+        3,
+        4
+      ],
+      "comm_link_ids": [
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "swarm_id": 3,
+      "client_ids": [],
+      "server_ids": [
+        5,
+        6
+      ],
+      "comm_link_ids": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    }
+  ]
+}

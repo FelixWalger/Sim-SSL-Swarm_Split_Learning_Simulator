@@ -1,0 +1,49 @@
+{
+    "simulation_dir": "Simulation",
+    "num_systems": 3,
+    "num_servers": 6,
+    "num_clients": 3,
+    "num_swarms": 3,
+    "num_decoder_Blocks": 9,
+    "local_steps":300,
+    "global_steps": 1200,
+    "time_quantum":0.001,
+    "job_launch_mode": "deterministic",
+    "step_hard_limit": false,
+
+    "server_properties": {
+      "throughput_range": [75, 150],
+      "memory_range_in_GB": [2, 32],
+      "dropout_prob_range": [0.01, 0.1],
+      "selection_strategy": "FIFO",     
+      "down_server_time_range_min": [0.5, 3],
+      "up_server_time_range_min": [30, 120],
+      "degradation_rate": [0, 0.15]
+      },
+      "client_properties": {
+      "token_length_range": [128, 2048],
+      "prompt_mode": "all_together"
+      },
+      "system_properties": {
+      "max_sequence_length": 2048,
+      "memory_mapping_token_range": [256, 512]
+      },
+      "network_properties": {
+      "data_rate_range_Mbits/s": [25, 100],
+      "distance_range_km": [0, 30000],  
+      "propagation_speed_km/s": 100000,
+      "jitter_lognorm_param_tuples_mu_sigma": [[0.1, 0.1],[5, 0.1]],
+      "down_link_time_range_min": [0.1, 0.2],
+      "up_link_time_range_min": [2, 10]
+      },
+  
+
+    "routing_policy": "default",
+    "addtional_decoder_block_param":0,
+    "precision": 32,
+    "precision_decoder_block_params": 0,
+    "d_model": 2048,
+
+    "seed": 567
+
+  }

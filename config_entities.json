@@ -1,0 +1,540 @@
+{
+  "clients": [
+    {
+      "client_id": 1,
+      "job_launch_probability": 0.0008,
+      "max_token_length": 2048,
+      "min_token_length": 128,
+      "external_job_launch": false,
+      "routing_policy": "default",
+      "prompt_mode": "all_together",
+      "config_filename": "config_simulation.json"
+    },
+    {
+      "client_id": 2,
+      "job_launch_probability": 0.0008,
+      "max_token_length": 2048,
+      "min_token_length": 128,
+      "external_job_launch": false,
+      "routing_policy": "default",
+      "prompt_mode": "all_together",
+      "config_filename": "config_simulation.json"
+    },
+    {
+      "client_id": 3,
+      "job_launch_probability": 0.0008,
+      "max_token_length": 2048,
+      "min_token_length": 128,
+      "external_job_launch": false,
+      "routing_policy": "default",
+      "prompt_mode": "all_together",
+      "config_filename": "config_simulation.json"
+    }
+  ],
+  "servers": [
+    {
+      "server_id": 1,
+      "base_throughput": 750,
+      "epsilon": 0,
+      "memory_capacity": 2394086380,
+      "throughput_dist_std_factor": 0.1,
+      "degrading_factor": 0.14606088523784955,
+      "recovery_rate": 0.01655418622634314,
+      "failure_rate": 0.00030724430285051374,
+      "gamma": 0.1,
+      "selection_strategy": "FIFO",
+      "config_filename": "config_simulation.json",
+      "decoder_block_ids": [
+        1
+      ]
+    },
+    {
+      "server_id": 2,
+      "base_throughput": 975,
+      "epsilon": 0,
+      "memory_capacity": 9470934920,
+      "throughput_dist_std_factor": 0.1,
+      "degrading_factor": 0.049228574355674466,
+      "recovery_rate": 0.013357910275777289,
+      "failure_rate": 0.00017824804458336837,
+      "gamma": 0.1,
+      "selection_strategy": "FIFO",
+      "config_filename": "config_simulation.json",
+      "decoder_block_ids": [
+        2
+      ]
+    },
+    {
+      "server_id": 3,
+      "base_throughput": 1125,
+      "epsilon": 0,
+      "memory_capacity": 16245421748,
+      "throughput_dist_std_factor": 0.1,
+      "degrading_factor": 0.032130102011629885,
+      "recovery_rate": 0.006985192304743506,
+      "failure_rate": 0.0002496253608452005,
+      "gamma": 0.1,
+      "selection_strategy": "FIFO",
+      "config_filename": "config_simulation.json",
+      "decoder_block_ids": [
+        3
+      ]
+    },
+    {
+      "server_id": 4,
+      "base_throughput": 1050,
+      "epsilon": 0,
+      "memory_capacity": 23847308338,
+      "throughput_dist_std_factor": 0.1,
+      "degrading_factor": 0.06145743325617964,
+      "recovery_rate": 0.009279169885848301,
+      "failure_rate": 0.00024074020018073487,
+      "gamma": 0.1,
+      "selection_strategy": "FIFO",
+      "config_filename": "config_simulation.json",
+      "decoder_block_ids": [
+        4
+      ]
+    },
+    {
+      "server_id": 5,
+      "base_throughput": 1350,
+      "epsilon": 0,
+      "memory_capacity": 17898245353,
+      "throughput_dist_std_factor": 0.1,
+      "degrading_factor": 0.07633326053761692,
+      "recovery_rate": 0.010052311165182735,
+      "failure_rate": 0.00018930668817783623,
+      "gamma": 0.1,
+      "selection_strategy": "FIFO",
+      "config_filename": "config_simulation.json",
+      "decoder_block_ids": [
+        5
+      ]
+    },
+    {
+      "server_id": 6,
+      "base_throughput": 850,
+      "epsilon": 0,
+      "memory_capacity": 4751501983,
+      "throughput_dist_std_factor": 0.1,
+      "degrading_factor": 0.07966566341415168,
+      "recovery_rate": 0.006496876446213688,
+      "failure_rate": 0.00025878598837674014,
+      "gamma": 0.1,
+      "selection_strategy": "FIFO",
+      "config_filename": "config_simulation.json",
+      "decoder_block_ids": [
+        6
+      ]
+    }
+  ],
+  "comm_links": [
+    {
+      "link_id": 1,
+      "from_entity": {
+        "type": "client",
+        "id": 1
+      },
+      "to_entity": {
+        "type": "server",
+        "id": 1
+      },
+      "data_rate_bps": 1000000000.0,
+      "speed_of_signal_m_s": 300000000.0,
+      "physical_length_m": 24334364.168736454,
+      "jitter_logN_mu": 5,
+      "jitter_logN_sigma": 0.1,
+      "recovery_rate": 0.11705721753903466,
+      "failure_rate": 0.007524104741093601,
+      "time_quantum": 1.0
+    },
+    {
+      "link_id": 2,
+      "from_entity": {
+        "type": "client",
+        "id": 1
+      },
+      "to_entity": {
+        "type": "server",
+        "id": 2
+      },
+      "data_rate_bps": 1000000000.0,
+      "speed_of_signal_m_s": 300000000.0,
+      "physical_length_m": 15618832.390938625,
+      "jitter_logN_mu": 5,
+      "jitter_logN_sigma": 0.1,
+      "recovery_rate": 0.15678805744767044,
+      "failure_rate": 0.0017592419016048712,
+      "time_quantum": 1.0
+    },
+    {
+      "link_id": 3,
+      "from_entity": {
+        "type": "client",
+        "id": 2
+      },
+      "to_entity": {
+        "type": "server",
+        "id": 1
+      },
+      "data_rate_bps": 1000000000.0,
+      "speed_of_signal_m_s": 300000000.0,
+      "physical_length_m": 2247831.808536879,
+      "jitter_logN_mu": 0.1,
+      "jitter_logN_sigma": 0.1,
+      "recovery_rate": 0.08467196944917438,
+      "failure_rate": 0.0030000556580831762,
+      "time_quantum": 1.0
+    },
+    {
+      "link_id": 4,
+      "from_entity": {
+        "type": "client",
+        "id": 2
+      },
+      "to_entity": {
+        "type": "server",
+        "id": 2
+      },
+      "data_rate_bps": 1000000000.0,
+      "speed_of_signal_m_s": 300000000.0,
+      "physical_length_m": 14312104.42650726,
+      "jitter_logN_mu": 0.1,
+      "jitter_logN_sigma": 0.1,
+      "recovery_rate": 0.11553106409003451,
+      "failure_rate": 0.007464720877954318,
+      "time_quantum": 1.0
+    },
+    {
+      "link_id": 5,
+      "from_entity": {
+        "type": "client",
+        "id": 3
+      },
+      "to_entity": {
+        "type": "server",
+        "id": 1
+      },
+      "data_rate_bps": 1000000000.0,
+      "speed_of_signal_m_s": 300000000.0,
+      "physical_length_m": 27890309.613314588,
+      "jitter_logN_mu": 5,
+      "jitter_logN_sigma": 0.1,
+      "recovery_rate": 0.08992463007922526,
+      "failure_rate": 0.0018941881275264898,
+      "time_quantum": 1.0
+    },
+    {
+      "link_id": 6,
+      "from_entity": {
+        "type": "client",
+        "id": 3
+      },
+      "to_entity": {
+        "type": "server",
+        "id": 2
+      },
+      "data_rate_bps": 1000000000.0,
+      "speed_of_signal_m_s": 300000000.0,
+      "physical_length_m": 3218556.494340771,
+      "jitter_logN_mu": 0.1,
+      "jitter_logN_sigma": 0.1,
+      "recovery_rate": 0.1421408687502179,
+      "failure_rate": 0.0019712951929084905,
+      "time_quantum": 1.0
+    },
+    {
+      "link_id": 7,
+      "from_entity": {
+        "type": "server",
+        "id": 1
+      },
+      "to_entity": {
+        "type": "server",
+        "id": 3
+      },
+      "data_rate_bps": 92978110.40656273,
+      "speed_of_signal_m_s": 100000000,
+      "physical_length_m": 19188405.739139535,
+      "jitter_logN_mu": 5,
+      "jitter_logN_sigma": 0.1,
+      "recovery_rate": 0.1298703814049624,
+      "failure_rate": 0.0020748292134693752,
+      "time_quantum": 1.0
+    },
+    {
+      "link_id": 8,
+      "from_entity": {
+        "type": "server",
+        "id": 1
+      },
+      "to_entity": {
+        "type": "server",
+        "id": 4
+      },
+      "data_rate_bps": 77680073.60622238,
+      "speed_of_signal_m_s": 100000000,
+      "physical_length_m": 11012608.979311138,
+      "jitter_logN_mu": 0.1,
+      "jitter_logN_sigma": 0.1,
+      "recovery_rate": 0.10341890386912993,
+      "failure_rate": 0.0031705151780344683,
+      "time_quantum": 1.0
+    },
+    {
+      "link_id": 9,
+      "from_entity": {
+        "type": "server",
+        "id": 2
+      },
+      "to_entity": {
+        "type": "server",
+        "id": 3
+      },
+      "data_rate_bps": 47032145.53660666,
+      "speed_of_signal_m_s": 100000000,
+      "physical_length_m": 20682569.279779024,
+      "jitter_logN_mu": 0.1,
+      "jitter_logN_sigma": 0.1,
+      "recovery_rate": 0.12735421562055627,
+      "failure_rate": 0.004396284154569841,
+      "time_quantum": 1.0
+    },
+    {
+      "link_id": 10,
+      "from_entity": {
+        "type": "server",
+        "id": 2
+      },
+      "to_entity": {
+        "type": "server",
+        "id": 4
+      },
+      "data_rate_bps": 43337851.06328629,
+      "speed_of_signal_m_s": 100000000,
+      "physical_length_m": 3677338.2052820046,
+      "jitter_logN_mu": 0.1,
+      "jitter_logN_sigma": 0.1,
+      "recovery_rate": 0.09773256993588736,
+      "failure_rate": 0.0020017552736170505,
+      "time_quantum": 1.0
+    },
+    {
+      "link_id": 11,
+      "from_entity": {
+        "type": "server",
+        "id": 3
+      },
+      "to_entity": {
+        "type": "server",
+        "id": 5
+      },
+      "data_rate_bps": 39520100.078051925,
+      "speed_of_signal_m_s": 100000000,
+      "physical_length_m": 16266635.384056414,
+      "jitter_logN_mu": 5,
+      "jitter_logN_sigma": 0.1,
+      "recovery_rate": 0.10373253434470231,
+      "failure_rate": 0.002617672238353225,
+      "time_quantum": 1.0
+    },
+    {
+      "link_id": 12,
+      "from_entity": {
+        "type": "server",
+        "id": 3
+      },
+      "to_entity": {
+        "type": "server",
+        "id": 6
+      },
+      "data_rate_bps": 43252172.692066796,
+      "speed_of_signal_m_s": 100000000,
+      "physical_length_m": 24429846.714872796,
+      "jitter_logN_mu": 5,
+      "jitter_logN_sigma": 0.1,
+      "recovery_rate": 0.11120713180754271,
+      "failure_rate": 0.0016774020383545924,
+      "time_quantum": 1.0
+    },
+    {
+      "link_id": 13,
+      "from_entity": {
+        "type": "server",
+        "id": 4
+      },
+      "to_entity": {
+        "type": "server",
+        "id": 5
+      },
+      "data_rate_bps": 94828364.37342736,
+      "speed_of_signal_m_s": 100000000,
+      "physical_length_m": 20664635.713987656,
+      "jitter_logN_mu": 0.1,
+      "jitter_logN_sigma": 0.1,
+      "recovery_rate": 0.11933295199110151,
+      "failure_rate": 0.002267900874406225,
+      "time_quantum": 1.0
+    },
+    {
+      "link_id": 14,
+      "from_entity": {
+        "type": "server",
+        "id": 4
+      },
+      "to_entity": {
+        "type": "server",
+        "id": 6
+      },
+      "data_rate_bps": 26183354.750354093,
+      "speed_of_signal_m_s": 100000000,
+      "physical_length_m": 1998679.7391546464,
+      "jitter_logN_mu": 5,
+      "jitter_logN_sigma": 0.1,
+      "recovery_rate": 0.1123985631889416,
+      "failure_rate": 0.0027217395249266524,
+      "time_quantum": 1.0
+    },
+    {
+      "link_id": 15,
+      "from_entity": {
+        "type": "server",
+        "id": 5
+      },
+      "to_entity": {
+        "type": "client",
+        "id": 1
+      },
+      "data_rate_bps": 1000000000.0,
+      "speed_of_signal_m_s": 300000000.0,
+      "physical_length_m": 16484326.001208745,
+      "jitter_logN_mu": 5,
+      "jitter_logN_sigma": 0.1,
+      "recovery_rate": 0.11332872939374529,
+      "failure_rate": 0.004830110593390169,
+      "time_quantum": 1.0
+    },
+    {
+      "link_id": 16,
+      "from_entity": {
+        "type": "server",
+        "id": 6
+      },
+      "to_entity": {
+        "type": "client",
+        "id": 1
+      },
+      "data_rate_bps": 1000000000.0,
+      "speed_of_signal_m_s": 300000000.0,
+      "physical_length_m": 20530416.43182554,
+      "jitter_logN_mu": 5,
+      "jitter_logN_sigma": 0.1,
+      "recovery_rate": 0.16540918998040394,
+      "failure_rate": 0.005257144694943659,
+      "time_quantum": 1.0
+    },
+    {
+      "link_id": 17,
+      "from_entity": {
+        "type": "server",
+        "id": 5
+      },
+      "to_entity": {
+        "type": "client",
+        "id": 2
+      },
+      "data_rate_bps": 1000000000.0,
+      "speed_of_signal_m_s": 300000000.0,
+      "physical_length_m": 28597549.473808926,
+      "jitter_logN_mu": 0.1,
+      "jitter_logN_sigma": 0.1,
+      "recovery_rate": 0.08976654280634383,
+      "failure_rate": 0.0027671746779575975,
+      "time_quantum": 1.0
+    },
+    {
+      "link_id": 18,
+      "from_entity": {
+        "type": "server",
+        "id": 6
+      },
+      "to_entity": {
+        "type": "client",
+        "id": 2
+      },
+      "data_rate_bps": 1000000000.0,
+      "speed_of_signal_m_s": 300000000.0,
+      "physical_length_m": 6019256.278969485,
+      "jitter_logN_mu": 5,
+      "jitter_logN_sigma": 0.1,
+      "recovery_rate": 0.0882034029851995,
+      "failure_rate": 0.002424853827013388,
+      "time_quantum": 1.0
+    },
+    {
+      "link_id": 19,
+      "from_entity": {
+        "type": "server",
+        "id": 5
+      },
+      "to_entity": {
+        "type": "client",
+        "id": 3
+      },
+      "data_rate_bps": 1000000000.0,
+      "speed_of_signal_m_s": 300000000.0,
+      "physical_length_m": 20332459.815409955,
+      "jitter_logN_mu": 0.1,
+      "jitter_logN_sigma": 0.1,
+      "recovery_rate": 0.09519701944437908,
+      "failure_rate": 0.003196185655163364,
+      "time_quantum": 1.0
+    },
+    {
+      "link_id": 20,
+      "from_entity": {
+        "type": "server",
+        "id": 6
+      },
+      "to_entity": {
+        "type": "client",
+        "id": 3
+      },
+      "data_rate_bps": 1000000000.0,
+      "speed_of_signal_m_s": 300000000.0,
+      "physical_length_m": 2766101.586393063,
+      "jitter_logN_mu": 5,
+      "jitter_logN_sigma": 0.1,
+      "recovery_rate": 0.09251664873513034,
+      "failure_rate": 0.0036951879281995523,
+      "time_quantum": 1.0
+    }
+  ],
+  "decoder_blocks": [
+    {
+      "block_id": 1,
+      "processing_efficiency": 1.0
+    },
+    {
+      "block_id": 2,
+      "processing_efficiency": 1.0
+    },
+    {
+      "block_id": 3,
+      "processing_efficiency": 1.0
+    },
+    {
+      "block_id": 4,
+      "processing_efficiency": 1.0
+    },
+    {
+      "block_id": 5,
+      "processing_efficiency": 1.0
+    },
+    {
+      "block_id": 6,
+      "processing_efficiency": 1.0
+    }
+  ]
+}
